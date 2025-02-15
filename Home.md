@@ -1,3 +1,8 @@
+Nối pulse train sử dụng sườn âm:
+
+![image](https://github.com/user-attachments/assets/031b82cd-e0de-4040-9cb1-8c7eca47cb1b)
+
+
 ![image](https://github.com/user-attachments/assets/7c49136d-4691-4b76-9103-18c83bf96e87)
 ![image](https://github.com/user-attachments/assets/c62599cb-17c3-4776-9c21-a206109b6d10)
 ![image](https://github.com/user-attachments/assets/4b19245e-c59f-40e8-8bea-e800cf60d7d5)
