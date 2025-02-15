@@ -1,3 +1,19 @@
+
+![image](https://github.com/user-attachments/assets/de0baa12-91b9-45b6-944e-7ce89be82ced)
+
+
+Motor bị đi ngược:
+
+![image](https://github.com/user-attachments/assets/7895335e-3047-4588-b901-0566a96aa8bb)
+
+Hoặc cái này, không biết thế nào????
+
+![image](https://github.com/user-attachments/assets/6d609690-7265-4ee0-b37d-b7b187a92ae6)
+
+Câu trả lời:
+
+![image](https://github.com/user-attachments/assets/72bf8786-6553-4f8a-b790-a9aca0a04f16)
+
 Nối pulse train sử dụng sườn âm:
 
 ![image](https://github.com/user-attachments/assets/031b82cd-e0de-4040-9cb1-8c7eca47cb1b)
