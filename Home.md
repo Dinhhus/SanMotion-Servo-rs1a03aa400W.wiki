@@ -1,6 +1,4 @@
 
-![image](https://github.com/user-attachments/assets/de0baa12-91b9-45b6-944e-7ce89be82ced)
-
 
 Motor bị đi ngược:
 
